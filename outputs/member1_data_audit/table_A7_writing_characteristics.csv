@@ -1,0 +1,9 @@
+,negative,neutral,positive,all
+Contains Turkish characters,96.89,96.34,98.01,97.1
+No Turkish characters (≥ 3 words),2.35,3.0,1.89,2.4
+All upper case,0.41,0.12,0.14,0.22
+Elongated letters (e.g. çoook),1.21,0.71,1.78,1.24
+Exclamation mark,2.01,0.28,0.91,1.07
+Emoji,4.97,4.78,13.33,7.8
+Digits,11.05,7.77,9.93,9.61
+Contains URL,0.0,0.0,0.0,0.0

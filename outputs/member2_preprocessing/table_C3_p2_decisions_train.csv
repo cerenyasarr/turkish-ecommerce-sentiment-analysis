@@ -1,0 +1,8 @@
+decision,distinct_tokens,token_occurrences,distinct_%,occurrence_%
+unchanged (already lemma),3510,410044,5.51,32.75
+kept: ambiguous,8356,341033,13.12,27.24
+lemmatized,22161,309841,34.81,24.75
+kept: unknown word,23642,75646,37.13,6.04
+kept: negation morpheme,5290,72338,8.31,5.78
+kept: negation word,14,29844,0.02,2.38
+kept: non-alphabetic,693,13217,1.09,1.06

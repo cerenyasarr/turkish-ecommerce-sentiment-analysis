@@ -1,0 +1,61 @@
+pattern,id,label,review,reviewer_note,category (negation/mixed/irony/label mismatch/domain/neutral-uncertain/ok),label_plausible (yes/unclear/no)
+negation,118023,negative,Denedim bizzat hiç kokmuyor camasırlar yıkandıktan sonra bu yumuşatıcıdan almam birdaha zaten indirimden almıştım denemek için,"Negated verbs (kokmuyor, almam) carry the negative polarity.",negation,yes
+negation,51026,negative,"Ürün anlatıldığı kadar iyi değil, bikere beyaz yapıyor, hiç memnun kalmadım, başka bir markanın kremini sipariş verdim.","'iyi değil', 'hiç memnun kalmadım': clear negation.",negation,yes
+negation,59720,negative,Akneye eğilimli bir cildim var bitene kadar kullandım fakat hiç azaltmadı aknelerimi. Fakat yüzü kurutmadan güzel temizliyor.,Main complaint negative (acne not reduced); positive aside after 'fakat'.,mixed,yes
+negation,107579,negative,Hiç bir işe yaramıyor kaç haftadır kullanıyorum,'hiç bir işe yaramıyor': negation with negative polarity.,negation,yes
+negation,27341,neutral,"Normalde köpük kullanıyordum ve tabi saçımı sertleştiriyordu ancak buklelerim belirgin ve güzeldi, dışarda da pek dağılmıyordu. Bunu denemek istedim saçlarımı sertleştirmeyeceği için. Hiç ürün kullanmamaya göre iyi ancak beklediğim etkiyi gösteremedi en ÖNEMLİSİ tutuculuk etkisi UZUN DEĞİL",Better than nothing but expected effect not reached; neutral is defensible.,mixed,yes
+negation,121252,neutral,lip gloss olarak kullanılırsa hoş ama dolgunlastirici etkisi yok,Nice as gloss but no plumping effect; neutral fits.,mixed,yes
+negation,133546,neutral,Çok da iyi değil beyaz renk bırakıyor ve çabuk bitiyor,"'Çok da iyi değil', leaves white marks, runs out fast: reads negative.",label mismatch,no
+negation,31303,neutral,"Ehh işte, fena değil. Ama teslimatciya teşekkür ederim.",'fena değil' (not bad) = mildly positive via negation; neutral acceptable.,negation,yes
+negation,145494,positive,ürün çok yagli az parmak uclariyla almaniz yeterli yikarken de zor cikiyor ama güzel nemlendiriyor saclarim yumusacik oldu sac diblerine uygulanirsa kuruluk var işe yok ediyor çok güzel,"Oily and hard to rinse, but moisturises well; overall positive.",mixed,yes
+negation,126336,positive,İlk kullanışımda bile cildim değişti. 3.günüm ve yüzüm hem pembeleşti hemde parlıyor. Pahalı olanlardan hiçbir farkı yok. Çok memnunum,'hiçbir farkı yok' compares favourably with expensive brands: negation with positive meaning.,negation,yes
+negation,140708,positive,ürünü alalı 1 aya yakın oluyor hemen her gün kullanıyorum daha hiç şarj etmedim. cildine önem verenlere tavsiye ederim siyah noktaları azaltiyor. tek eksisi şarj yerini kapatan minik bir tipasi var o düşüyor ☺️  editt: ürün cop şarjı bittikten sonra her kullanım sonra şarj etmem.gerekti çok mutsuzum,"Edited review says the device became useless ('çöp', 'çok mutsuzum'); label reflects the first version.",label mismatch,no
+negation,109621,positive,"İlk kullanımda bile cildim yumuşacık oldu, içinden kendi şarjı da çıkıyor, gücü yeterli, başka markalara bakmaya gerek yok",'bakmaya gerek yok': negation used positively.,negation,yes
+mixed (ama/fakat),113492,negative,Çok adi ve her yeri çatlak geldi..boyutları kullanışlı uygun diye aldım ama üç tl ye bile değmez tavsiye etmiyorum..,"'değmez', 'tavsiye etmiyorum'; 'ama' is not a real contrast here.",negation,yes
+mixed (ama/fakat),131179,negative,Verdiğim bir yıldız ürün için değil mağazaya yaptığım değerlendirme. Ürün gayet güzel boyutu da çok küçük değil minicik sıkmak bile zaten yetiyor fakat Simple'ın birkaç ürününü daha aldım buradan 20 Mayıs'ta verdiğim sipariş anca elime ulaştı.Aşırı yavaş.,"Product praised; 1 star given for slow delivery. Label follows the rating, not the product text.",mixed,unclear
+mixed (ama/fakat),56694,negative,Bu ürün  çok iy olabilir ama bana uygn degl ufak siyh noktalan var ama hiç yapamadm,"Heavy misspellings (uygn, degl, yapamadm); negation still clear.",negation,yes
+mixed (ama/fakat),124548,negative,Ürün elime ulaştı fakat içinde şarj aparatı çıkmadı o yüzden iade ediyorum mecbur.,"Missing charger, product returned: negative experience.",ok,yes
+mixed (ama/fakat),29168,neutral,"1 aydır kullanıyorum, bebek saçlarım uzamaya başladı ama bende çok kepek yaptı, o yüzden bir daha tercih edeceğimi sanmam","Hair growth positive, dandruff negative, will not buy again; leans negative.",mixed,yes
+mixed (ama/fakat),11542,neutral,"Bende bir yanma ,öksürük ya da herhangi bir durum olmadı.. Bilemedim ama herkeste aynı etkiyi göstermiyor galiba.. Oysa cayır cayır hissetmeyi çok isterdim 😄","No effect felt, laughing emoji; mild disappointment, neutral plausible.",neutral-uncertain,yes
+mixed (ama/fakat),84451,neutral,"henüz iki kere kullandım etkisi kısa süreli  oldu, fakat saçtaki türünculasmalari götürdüğü söylenebilir , memnun kaldm",Short-lived effect but 'memnun kaldım'; leans positive.,mixed,unclear
+mixed (ama/fakat),37978,neutral,Çok kullanamadım ama fiyatına göre güzel,"Barely used, 'fiyatına göre güzel'; neutral fits.",mixed,yes
+mixed (ama/fakat),122817,positive,Tuzsuz gerçekten köpürmüyor ama saçları temizliyor. Sertleşme yapmadı maske ile kullanıldığında etkisi çok daha yumuşak ve parlak. Fiyatına göre performansı çok iyi.,"Does not foam but cleans well, 'çok iyi'; positive fits.",mixed,yes
+mixed (ama/fakat),78883,positive,Ürünün yoğunluğu bana biraz az geldi. Kuru dudaklar için bir tık hafif kalabilir. Ama yaz mevsimi olduğu için ideal👍,"Slightly light, 'ama' ideal for summer; positive fits.",mixed,yes
+mixed (ama/fakat),116394,positive,Aşırı memnunum ben çok uygun fiyata aldım ama o fiyata bu kalite mükemmel,"'ama' introduces emphasis, not contrast; clearly positive.",ok,yes
+mixed (ama/fakat),145677,positive,Tamamen rastgele almıştım kokusunu hiç bilmeden. Kokusu çok güzel çiçek ağırlıklı ama tabi mükemmel bişey beklemeyin. Kalıcılığı az tabi .,"Scent praised but 'don't expect perfection', low longevity; could be neutral.",mixed,unclear
+emoji,14558,negative,Birinci yıkamada rengi soldu ücretine değmez almayın kesinlikle 👎👎 Üstelik görselde gözüktüğü gibi Canlı değil,"Colour faded, 'almayın', thumbs-down emojis.",ok,yes
+emoji,117307,negative,hiç beğenmedim ya da ben almayı basaramiyom 😂😂,'hiç beğenmedim' with laughing emojis; emoji polarity conflicts with text.,negation,yes
+emoji,102944,negative,Silikonlari asla tutmuyor 😔,'asla tutmuyor' with sad emoji.,negation,yes
+emoji,91198,negative,Verdiğim paraya pişmanım ürün berbat ve hiçbir işe yaradığını görmedim. Ürün geldi 1hafta sonra sürüyorum yüzde durmuyor aşağı doğru akıyor😠,"Regret, 'berbat', angry emoji.",ok,yes
+emoji,149314,neutral,Ürünü kullanıyorum ama çok fark etmedi ☹️,'çok fark etmedi' with sad emoji; leans negative.,neutral-uncertain,unclear
+emoji,84151,neutral,Ürünü yeni kullanmaya başladım güzel etkili bir krem gibi duruyor bakalım uzun süre kullandıktan sonra yine yorumumu yazicam😊,"Just started, will update later.",neutral-uncertain,yes
+emoji,29702,neutral,İndirimde iken almak çok iyi geldi 💮,"Comment on the discount, not the product; positive wording.",neutral-uncertain,unclear
+emoji,63628,neutral,Kremin yapısı çok yoğun kuru ve hassas cildimi yatıştırdı evet fakat sabah yüzünde yağ tabakasıyla uyandım hep sivilcelenme yaptı bıraktım kullanmayı 👎🏻,Soothed skin but caused breakouts and was abandoned; leans negative.,mixed,unclear
+emoji,118947,positive,Çok avantajlı bir set 💫👍,'Çok avantajlı' with positive emojis.,ok,yes
+emoji,149444,positive,küçük değil tam avuç içine göre ve mükemmel temizliyor 🤗,'küçük değil' = negation with positive meaning.,negation,yes
+emoji,5307,positive,"Kokusuna bayılıyorum, vücut spreyini kullanırdım şimdi parfümünü aldım Hızlı teslimat ve güzel paketleme 👌","Loves the scent, fast delivery.",ok,yes
+emoji,70353,positive,çok begendigim bir koku oldu. Hafif rahatsız etmiyor. Kargoda kısa sürede sorunsuz elime ulasti 😊,"'rahatsız etmiyor', 'sorunsuz': negation with positive meaning.",negation,yes
+no Turkish characters,130589,negative,bekledigim etkiyi goremedim,"Written without Turkish characters (bekledigim, goremedim); negative is clear.",ok,yes
+no Turkish characters,57354,negative,Yuzum yumusacik oldu. Ilk kullanimda piril piril bir cilt. Ama bir baktim sarji bitti. Taktim calismiyor. Cop oldu resmen. Paramin iadesini talep ediyorum,"First positive, then device stopped working, refund requested; negative fits.",mixed,yes
+no Turkish characters,119513,negative,fosfatsiz uretim olmali hipo alerjik olmali artik deterjanlar,"General wish about detergents, no evaluation of this product.",label mismatch,unclear
+no Turkish characters,133330,negative,Gram etkisi yok ya :D,'Gram etkisi yok' with ':D'; negative.,negation,yes
+no Turkish characters,130470,neutral,ferah ve fresh bir koku,'ferah ve fresh bir koku' reads positive.,label mismatch,no
+no Turkish characters,73060,neutral,tavsiye ederim gayet uygun,'tavsiye ederim gayet uygun' reads positive.,label mismatch,no
+no Turkish characters,54494,neutral,fena sayilmaz elinizde yoksa alin derim,'fena sayılmaz' = mild approval; neutral plausible.,negation,yes
+no Turkish characters,139681,neutral,Esimle birlikte kullaniyoruz  gayet hos kaliciligi yok,Pleasant but not long-lasting; neutral fits.,mixed,yes
+no Turkish characters,91003,positive,Severek kullandigim bir rimel. Tavsiye ederim👍🏻,'Tavsiye ederim'; ASCII spelling.,ok,yes
+no Turkish characters,56122,positive,fiyati ciddi anlamda uygun,Price is good; ASCII spelling.,ok,yes
+no Turkish characters,50026,positive,Fiyati uygun gorunce oyle bir deneyeyim diye almistim. Iyi ki almisim 4 gundur duzenli kullaniyorum. Cildim parlak ve temiz gorunuyor. Burnumun uzerindeki siyah noktalar ciddi anlamda azaldi. Memnun kaldim 👌🏼,Clearly positive; ASCII spelling.,ok,yes
+no Turkish characters,80603,positive,yeni kullanmaya basladim faydasini gorunce yorumumu guncelliyecegim,"Just started using it, will update: reads neutral, not positive.",label mismatch,no
+very short (≤ 2 words),139601,negative,dökülüyo ucu,"Very short, informal spelling (dökülüyo); negative.",ok,yes
+very short (≤ 2 words),73727,negative,Kesinlikte yapıştırmıyor,'yapıştırmıyor': negated verb; misspelled 'Kesinlikte'.,negation,yes
+very short (≤ 2 words),81731,negative,Vazelin gibi,'Vazelin gibi' (like vaseline): polarity depends on product type.,domain,unclear
+very short (≤ 2 words),97610,negative,Fayda görmedim,'Fayda görmedim': negated verb.,negation,yes
+very short (≤ 2 words),98147,neutral,çok nemlendirici,'çok nemlendirici' reads positive.,label mismatch,no
+very short (≤ 2 words),119302,neutral,Çizgilere doluyo,'Çizgilere doluyor' is negative for cosmetics; domain knowledge needed.,domain,unclear
+very short (≤ 2 words),82403,neutral,Denenme aşamasında,Still being tried; neutral fits.,ok,yes
+very short (≤ 2 words),55892,neutral,Güzeldi.........,'Güzeldi' reads positive; long ellipsis may signal hesitation.,label mismatch,unclear
+very short (≤ 2 words),86357,positive,Bence harika,'Bence harika'.,ok,yes
+very short (≤ 2 words),91102,positive,Yıllardır vazgeçemediğim,'vazgeçemediğim': negated verb with positive meaning.,negation,yes
+very short (≤ 2 words),121354,positive,Ekonomik kaliteli.,'Ekonomik kaliteli'.,ok,yes
+very short (≤ 2 words),48647,positive,bayıldım mükemmel,'bayıldım mükemmel'.,ok,yes

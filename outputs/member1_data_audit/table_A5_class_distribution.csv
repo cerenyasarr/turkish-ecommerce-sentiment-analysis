@@ -1,0 +1,5 @@
+,before_cleaning,after_cleaning,removed,after_percent
+negative,50000.0,45867.0,4133.0,33.11
+neutral,50000.0,44751.0,5249.0,32.31
+positive,50000.0,47895.0,2105.0,34.58
+total,150000.0,138513.0,11487.0,100.0

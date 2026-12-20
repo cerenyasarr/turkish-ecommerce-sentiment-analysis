@@ -1,0 +1,7 @@
+measure,value
+Reviews,138513
+Groups (including singletons),135236
+Near-duplicate groups (size ≥ 2),1786
+Reviews inside near-duplicate groups,5063
+Largest group size,43
+Near-duplicate groups with mixed labels,584

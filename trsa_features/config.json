@@ -1,0 +1,84 @@
+{
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "label2id": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "seed": 42,
+  "retained_records": 138513,
+  "partition": {
+    "method": "StratifiedGroupKFold(n_splits=7, shuffle=True, random_state=42); fold1=test, fold2=val, folds3-7=train",
+    "groups": "near-duplicate groups (char 5-gram Jaccard >= 0.8, MinHash 64 perm / 16 bands)",
+    "counts": {
+      "train": 98938,
+      "val": 19786,
+      "test": 19789,
+      "trainval": 118724
+    }
+  },
+  "preprocessing": {
+    "P1": "html unescape + tag removal, NFC, I->ı / İ->i then lower, URL->urltoken, punctuation/emoji->space, whitespace collapse; no stop-word removal",
+    "P2": "P1 + Zeyrek 1.1.0 lemmatization of unambiguous tokens only; keep original for negation words, Neg/Unable/Without morphemes, ambiguous or unknown tokens"
+  },
+  "tfidf_params": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 1.0,
+    "max_features": 50000,
+    "sublinear_tf": false,
+    "smooth_idf": true,
+    "norm": "l2",
+    "lowercase": false
+  },
+  "regimes": {
+    "tune": "fit on train; transform train, val",
+    "final": "fit on train+val; transform trainval, test"
+  },
+  "shapes": {
+    "p1": {
+      "tune_train": [
+        98938,
+        50000
+      ],
+      "tune_val": [
+        19786,
+        50000
+      ],
+      "final_trainval": [
+        118724,
+        50000
+      ],
+      "final_test": [
+        19789,
+        50000
+      ]
+    },
+    "p2": {
+      "tune_train": [
+        98938,
+        50000
+      ],
+      "tune_val": [
+        19786,
+        50000
+      ],
+      "final_trainval": [
+        118724,
+        50000
+      ],
+      "final_test": [
+        19789,
+        50000
+      ]
+    }
+  }
+}

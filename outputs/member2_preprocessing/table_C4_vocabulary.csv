@@ -1,0 +1,4 @@
+,vocabulary_size,mean_tokens,median_tokens,hapax_terms,hapax_%
+Raw (Turkish lowercase only),77059.0,12.5,10.0,43966.0,57.1
+P1,77041.0,12.5,10.0,43952.0,57.1
+P2,52312.0,12.5,10.0,31398.0,60.0

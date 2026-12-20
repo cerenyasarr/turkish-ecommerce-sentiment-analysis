@@ -1,0 +1,10 @@
+check,count,percent
+Missing review (NaN),0,0.0
+Missing label (NaN),0,0.0
+Empty / whitespace-only review,0,0.0
+"Label outside {Positive, Negative, Neutral}",0,0.0
+No letters (no lexical content),60,0.04
+Shorter than 3 characters,0,0.0
+Single-word review,956,0.637
+Contains a URL,2,0.001
+Contains an HTML tag,0,0.0

@@ -1,0 +1,41 @@
+token,frequency,p2_output,decision,correct? (y/n),note
+bayıldım,548,bayıldım,kept: ambiguous,y,Two analyses (bayılmak / bayıl-); keeping the original is safe.
+fazlasıyla,137,fazlasıyla,kept: ambiguous,y,Adverb; keeping the original is correct.
+kapatıcısı,9,kapatıcısı,kept: ambiguous,y,"Lemma would be kapatıcı; keeping is conservative, no meaning lost."
+kullanmamda,31,kullanmamda,kept: ambiguous,y,"-ma here is a verbal noun, not negation; kept as ambiguous, harmless."
+acısını,7,acısını,kept: ambiguous,y,"acı (pain/bitter) vs acısı: genuinely ambiguous, keep."
+kurutmaya,7,kurutmaya,kept: negation morpheme,y,"Over-protected: -ma is a verbal noun (kurutmaya = to drying), not negation. Harmless."
+yapılmıyor,11,yapılmıyor,kept: negation morpheme,y,True negation (-mı-yor); correctly kept.
+etmeyen,38,etmeyen,kept: negation morpheme,y,True negation (-me-yen); correctly kept.
+kırılmıyor,14,kırılmıyor,kept: negation morpheme,y,True negation; correctly kept.
+yapmam,18,yapmam,kept: negation morpheme,y,Negative aorist (I won't do) or verbal noun; keeping avoids reversing polarity.
+kusma,32,kusma,kept: negation morpheme,y,Noun 'vomiting' or negative imperative; keeping is safe.
+beğenmediğim,31,beğenmediğim,kept: negation morpheme,y,True negation; correctly kept (would otherwise merge with beğendiğim).
+34,68,34,kept: non-alphabetic,y,"Number, kept."
+7,102,7,kept: non-alphabetic,y,"Number, kept."
+ombre,23,ombre,kept: unknown word,y,"Foreign/product term, unknown to analyser; kept."
+güzelki,7,güzelki,kept: unknown word,y,"Typo for 'güzel ki'; unknown, kept."
+blistex,78,blistex,kept: unknown word,y,Brand name; kept.
+coat,5,coat,kept: unknown word,y,English word (e.g. top coat); kept.
+nemlendirci,5,nemlendirci,kept: unknown word,y,"Misspelling of nemlendirici; unknown, kept."
+etmistim,11,etmistim,kept: unknown word,y,"Written without Turkish characters (etmiştim); analyser cannot recognise it, kept."
+aldığını,42,almak,lemmatized,y,Correct lemma almak.
+anlamı,26,anlam,lemmatized,y,Correct lemma anlam.
+jeller,12,jel,lemmatized,y,Correct lemma jel.
+firmasından,5,firma,lemmatized,y,Correct lemma firma.
+ciltliyseniz,37,cilt,lemmatized,y,"Lemma cilt; derivational -li dropped (ciltli = with ... skin), meaning largely kept."
+umutluyum,21,umut,lemmatized,y,"Lemma umut; derivational -lu dropped (hopeful -> hope), polarity kept."
+uzar,10,uzamak,lemmatized,y,Correct lemma uzamak.
+listesinde,5,liste,lemmatized,y,Correct lemma liste.
+ulaşmadan,6,ulaşmak,lemmatized,y,"Lemma ulaşmak; -madan = 'before reaching', not sentiment negation."
+baskıları,5,baskı,lemmatized,y,Correct lemma baskı.
+ürünlerden,112,ürün,lemmatized,y,Correct lemma ürün.
+kenarlarına,5,kenar,lemmatized,y,Correct lemma kenar.
+alışverişim,9,alışveriş,lemmatized,y,Correct lemma alışveriş.
+ıslaklık,12,ıslak,lemmatized,y,"Lemma ıslak; derivational -lık dropped (wetness -> wet), meaning close."
+ışıltı,148,ışıltı,unchanged (already lemma),y,Already a lemma.
+dah,5,dah,unchanged (already lemma),y,"Truncated 'daha'; left unchanged, harmless."
+dürüst,5,dürüst,unchanged (already lemma),y,Already a lemma.
+hak,218,hak,unchanged (already lemma),y,Already a lemma.
+yumuşak,1038,yumuşak,unchanged (already lemma),y,Already a lemma.
+krem,1300,krem,unchanged (already lemma),y,Already a lemma.

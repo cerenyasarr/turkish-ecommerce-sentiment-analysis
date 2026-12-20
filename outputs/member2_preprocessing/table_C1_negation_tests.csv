@@ -1,0 +1,9 @@
+positive form,P2,negated form,P2 ,distinct
+beğendim,beğendim,beğenmedim,beğenmedim,True
+işe yaradı,işe yaramak,işe yaramadı,işe yaramadı,True
+tavsiye ederim,tavsiye ederim,tavsiye etmem,tavsiye etmem,True
+güzel,güzel,güzel değil,güzel değil,True
+sorun var,sorun var,sorun yok,sorun yok,True
+kaliteli,kalite,kalitesiz,kalitesiz,True
+geldi,gelmek,gelmedi,gelmedi,True
+memnun kaldım,memnun kaldım,memnun kalmadım,memnun kalmadım,True

@@ -1,0 +1,9 @@
+condition,regime,fitted_on,matrix,rows,features,non_zero_per_row,density_%,zero_vectors,fit_seconds,transform_seconds
+P1,tune,train,train,98938,50000,17.8,0.0356,122,2.22,1.15
+P1,tune,train,val,19786,50000,17.4,0.0348,21,,0.23
+P1,final,trainval,trainval,118724,50000,17.7,0.0355,143,2.47,1.36
+P1,final,trainval,test,19789,50000,17.4,0.0347,29,,0.23
+P2,tune,train,train,98938,50000,18.9,0.0378,106,1.82,1.12
+P2,tune,train,val,19786,50000,18.5,0.037,15,,0.23
+P2,final,trainval,trainval,118724,50000,18.9,0.0377,121,2.22,1.38
+P2,final,trainval,test,19789,50000,18.5,0.037,28,,0.23

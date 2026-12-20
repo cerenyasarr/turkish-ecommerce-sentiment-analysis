@@ -1,0 +1,29 @@
+{
+  "dataset": {
+    "name": "TRSAv1",
+    "source": "https://huggingface.co/datasets/maydogan/Turkish_SentimentAnalysis_TRSAv1",
+    "file": "TRSAv1.csv",
+    "sha256": "9a4ed0fdb4ae45f2d16322d9b459b4e924c39b2c18c43c29378adc417d966589",
+    "size_bytes": 16094674,
+    "utf8_decodable": true,
+    "file_modified": "2026-12-19T16:11:33"
+  },
+  "run_started": "2026-12-19T16:12:31",
+  "python": "3.12.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8,
+  "libraries": {
+    "numpy": "2.2.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "zeyrek": "1.1.0"
+  },
+  "seed": 42,
+  "retained_records": 138513,
+  "run_finished": "2026-12-19T16:13:42"
+}
