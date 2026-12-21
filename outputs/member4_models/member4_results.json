@@ -1,0 +1,101 @@
+{
+  "protocol": "select by validation macro-F1 (tune regime) -> refit on train+val (final regime) -> test once after label audit",
+  "baseline_validation": {
+    "accuracy": 0.3458,
+    "macro_precision": 0.1153,
+    "macro_recall": 0.3333,
+    "macro_f1": 0.1713,
+    "precision_negative": 0.0,
+    "recall_negative": 0.0,
+    "f1_negative": 0.0,
+    "precision_neutral": 0.0,
+    "recall_neutral": 0.0,
+    "f1_neutral": 0.0,
+    "precision_positive": 0.3458,
+    "recall_positive": 1.0,
+    "f1_positive": 0.5139
+  },
+  "experiments": [
+    {
+      "experiment": 1,
+      "model": "MultinomialNB",
+      "condition": "P1",
+      "selected": {
+        "alpha": 0.5
+      },
+      "on_grid_edge": false,
+      "validation": {
+        "macro_f1": 0.7986,
+        "accuracy": 0.7995,
+        "macro_precision": 0.801,
+        "macro_recall": 0.7979,
+        "f1_negative": 0.841,
+        "f1_neutral": 0.7191,
+        "f1_positive": 0.8358
+      },
+      "tune_fit_seconds": 0.02,
+      "model_file": "models/exp1_nb_p1_final.joblib"
+    },
+    {
+      "experiment": 2,
+      "model": "MultinomialNB",
+      "condition": "P2",
+      "selected": {
+        "alpha": 1.0
+      },
+      "on_grid_edge": false,
+      "validation": {
+        "macro_f1": 0.7997,
+        "accuracy": 0.8008,
+        "macro_precision": 0.8024,
+        "macro_recall": 0.7991,
+        "f1_negative": 0.8415,
+        "f1_neutral": 0.7205,
+        "f1_positive": 0.837
+      },
+      "tune_fit_seconds": 0.02,
+      "model_file": "models/exp2_nb_p2_final.joblib"
+    },
+    {
+      "experiment": 3,
+      "model": "LogisticRegression",
+      "condition": "P1",
+      "selected": {
+        "C": 1.0
+      },
+      "on_grid_edge": false,
+      "validation": {
+        "macro_f1": 0.8068,
+        "accuracy": 0.808,
+        "macro_precision": 0.8075,
+        "macro_recall": 0.8065,
+        "f1_negative": 0.8482,
+        "f1_neutral": 0.7258,
+        "f1_positive": 0.8462
+      },
+      "tune_fit_seconds": 3.98,
+      "model_file": "models/exp3_lr_p1_final.joblib"
+    },
+    {
+      "experiment": 4,
+      "model": "LogisticRegression",
+      "condition": "P2",
+      "selected": {
+        "C": 1.0
+      },
+      "on_grid_edge": false,
+      "validation": {
+        "macro_f1": 0.8071,
+        "accuracy": 0.8082,
+        "macro_precision": 0.8079,
+        "macro_recall": 0.8068,
+        "f1_negative": 0.8485,
+        "f1_neutral": 0.7266,
+        "f1_positive": 0.8462
+      },
+      "tune_fit_seconds": 2.68,
+      "model_file": "models/exp4_lr_p2_final.joblib"
+    }
+  ],
+  "final_test_evaluated": false
+}

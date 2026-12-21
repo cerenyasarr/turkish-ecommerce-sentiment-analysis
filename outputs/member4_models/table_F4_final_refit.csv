@@ -1,0 +1,5 @@
+experiment,model,condition,alpha,trained_on,rows,fit_seconds,n_iter,file,C
+1,MultinomialNB,P1,0.5,train+val,118724,0.02,,outputs/member4_models/models/exp1_nb_p1_final.joblib,
+2,MultinomialNB,P2,1.0,train+val,118724,0.02,,outputs/member4_models/models/exp2_nb_p2_final.joblib,
+3,LogisticRegression,P1,,train+val,118724,4.52,123.0,outputs/member4_models/models/exp3_lr_p1_final.joblib,1.0
+4,LogisticRegression,P2,,train+val,118724,2.75,69.0,outputs/member4_models/models/exp4_lr_p2_final.joblib,1.0
