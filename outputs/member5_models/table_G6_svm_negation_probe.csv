@@ -1,0 +1,25 @@
+condition,term,negative,neutral,positive
+P1,beğendim,-1.32,0.28,0.67
+P1,beğenmedim,2.56,-1.59,-2.48
+P1,güzel,-2.02,1.46,-0.08
+P1,güzel değil,1.44,-1.0,-0.83
+P1,sorun,-0.37,-0.07,0.46
+P1,sorun yok,-0.4,0.22,0.24
+P1,tavsiye ederim,-0.91,0.08,0.71
+P1,tavsiye etmem,1.19,-0.4,-0.97
+P1,kaliteli,0.07,0.02,-0.14
+P1,kalitesiz,2.34,-1.47,-1.61
+P1,değil,1.29,0.15,-2.23
+P1,yok,0.78,-0.19,-0.68
+P2,beğendim,-1.33,0.28,0.7
+P2,beğenmedim,2.59,-1.68,-2.45
+P2,güzel,-2.01,1.49,-0.1
+P2,güzel değil,1.41,-1.03,-0.82
+P2,sorun,-0.21,-0.1,0.38
+P2,sorun yok,-0.43,0.2,0.29
+P2,tavsiye ederim,-0.85,-0.02,0.73
+P2,tavsiye etmem,1.25,-0.42,-1.01
+P2,kaliteli,,,
+P2,kalitesiz,2.22,-1.42,-1.57
+P2,değil,1.26,0.18,-2.22
+P2,yok,0.69,-0.16,-0.63

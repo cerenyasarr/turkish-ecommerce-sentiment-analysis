@@ -1,0 +1,101 @@
+{
+  "protocol": "select by validation macro-F1 (tune regime) -> refit on train+val (final regime) -> test once after label audit",
+  "baseline_validation": {
+    "accuracy": 0.3458,
+    "macro_precision": 0.1153,
+    "macro_recall": 0.3333,
+    "macro_f1": 0.1713,
+    "precision_negative": 0.0,
+    "recall_negative": 0.0,
+    "f1_negative": 0.0,
+    "precision_neutral": 0.0,
+    "recall_neutral": 0.0,
+    "f1_neutral": 0.0,
+    "precision_positive": 0.3458,
+    "recall_positive": 1.0,
+    "f1_positive": 0.5139
+  },
+  "experiments": [
+    {
+      "experiment": 5,
+      "model": "LinearSVC",
+      "condition": "P1",
+      "selected": {
+        "C": 0.1
+      },
+      "on_grid_edge": true,
+      "validation": {
+        "macro_f1": 0.805,
+        "accuracy": 0.8067,
+        "macro_precision": 0.8057,
+        "macro_recall": 0.805,
+        "f1_negative": 0.8478,
+        "f1_neutral": 0.7225,
+        "f1_positive": 0.8446
+      },
+      "tune_fit_seconds": 1.87,
+      "model_file": "models/exp5_svm_p1_final.joblib"
+    },
+    {
+      "experiment": 6,
+      "model": "LinearSVC",
+      "condition": "P2",
+      "selected": {
+        "C": 0.1
+      },
+      "on_grid_edge": true,
+      "validation": {
+        "macro_f1": 0.8048,
+        "accuracy": 0.8064,
+        "macro_precision": 0.8057,
+        "macro_recall": 0.8047,
+        "f1_negative": 0.8473,
+        "f1_neutral": 0.7223,
+        "f1_positive": 0.8447
+      },
+      "tune_fit_seconds": 1.58,
+      "model_file": "models/exp6_svm_p2_final.joblib"
+    },
+    {
+      "experiment": 7,
+      "model": "RandomForest",
+      "condition": "P1",
+      "selected": {
+        "n_estimators": 150.0
+      },
+      "on_grid_edge": false,
+      "validation": {
+        "macro_f1": 0.7764,
+        "accuracy": 0.7781,
+        "macro_precision": 0.7765,
+        "macro_recall": 0.7766,
+        "f1_negative": 0.8199,
+        "f1_neutral": 0.693,
+        "f1_positive": 0.8165
+      },
+      "tune_fit_seconds": 227.15,
+      "model_file": "models/exp7_rf_p1_final.joblib"
+    },
+    {
+      "experiment": 8,
+      "model": "RandomForest",
+      "condition": "P2",
+      "selected": {
+        "n_estimators": 200.0
+      },
+      "on_grid_edge": true,
+      "validation": {
+        "macro_f1": 0.7817,
+        "accuracy": 0.7834,
+        "macro_precision": 0.7821,
+        "macro_recall": 0.7818,
+        "f1_negative": 0.8253,
+        "f1_neutral": 0.6977,
+        "f1_positive": 0.822
+      },
+      "tune_fit_seconds": 326.14,
+      "model_file": "models/exp8_rf_p2_final.joblib"
+    }
+  ],
+  "final_test_evaluated": false
+}

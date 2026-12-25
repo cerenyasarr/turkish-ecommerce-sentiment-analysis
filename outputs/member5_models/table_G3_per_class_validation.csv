@@ -1,0 +1,13 @@
+experiment,model,condition,C,split,class,precision,recall,f1,n_estimators
+5,LinearSVC,P1,0.1,validation,negative,0.8642,0.8321,0.8478,
+5,LinearSVC,P1,0.1,validation,neutral,0.7312,0.714,0.7225,
+5,LinearSVC,P1,0.1,validation,positive,0.8217,0.8689,0.8446,
+6,LinearSVC,P2,0.1,validation,negative,0.868,0.8277,0.8473,
+6,LinearSVC,P2,0.1,validation,neutral,0.7292,0.7156,0.7223,
+6,LinearSVC,P2,0.1,validation,positive,0.8201,0.8708,0.8447,
+7,RandomForest,P1,,validation,negative,0.8264,0.8135,0.8199,150.0
+7,RandomForest,P1,,validation,neutral,0.7007,0.6854,0.693,150.0
+7,RandomForest,P1,,validation,positive,0.8025,0.8309,0.8165,150.0
+8,RandomForest,P2,,validation,negative,0.8379,0.8132,0.8253,200.0
+8,RandomForest,P2,,validation,neutral,0.7056,0.6899,0.6977,200.0
+8,RandomForest,P2,,validation,positive,0.8028,0.8422,0.822,200.0

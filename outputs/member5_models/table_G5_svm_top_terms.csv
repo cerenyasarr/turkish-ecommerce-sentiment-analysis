@@ -1,0 +1,91 @@
+condition,class,rank,term,coefficient
+P1,negative,1,kumaşı,2.834
+P1,negative,2,beden,2.761
+P1,negative,3,iade,2.695
+P1,negative,4,berbat,2.654
+P1,negative,5,beğenmedim,2.557
+P1,negative,6,kötü,2.432
+P1,negative,7,almayın,2.374
+P1,negative,8,kalitesiz,2.337
+P1,negative,9,hiç,2.238
+P1,negative,10,dar,1.989
+P1,negative,11,tavsiye etmiyorum,1.928
+P1,negative,12,kumaş,1.863
+P1,negative,13,bozuldu,1.752
+P1,negative,14,çöpe,1.689
+P1,negative,15,etmiyorum,1.684
+P1,neutral,1,ama,3.266
+P1,neutral,2,fakat,2.652
+P1,neutral,3,ancak,2.119
+P1,neutral,4,biraz,1.924
+P1,neutral,5,orta,1.655
+P1,neutral,6,güzel,1.455
+P1,neutral,7,diyemem,1.443
+P1,neutral,8,ortalama,1.409
+P1,neutral,9,çok beğenmedim,1.4
+P1,neutral,10,yine de,1.292
+P1,neutral,11,pek,1.275
+P1,neutral,12,kötü değil,1.274
+P1,neutral,13,kullanılabilir,1.216
+P1,neutral,14,çok da,1.191
+P1,neutral,15,yalnız,1.19
+P1,positive,1,çok güzel,2.459
+P1,positive,2,harika,2.292
+P1,positive,3,yumuşacık,2.15
+P1,positive,4,teşekkürler,2.03
+P1,positive,5,çok iyi,1.842
+P1,positive,6,mükemmel,1.733
+P1,positive,7,küçük değil,1.71
+P1,positive,8,muhteşem,1.705
+P1,positive,9,en,1.597
+P1,positive,10,süper,1.542
+P1,positive,11,gerçekten,1.53
+P1,positive,12,yıllardır,1.503
+P1,positive,13,yumusacik,1.473
+P1,positive,14,tırnaklarım,1.458
+P1,positive,15,gayet,1.453
+P2,negative,1,kumaş,3.184
+P2,negative,2,beden,2.79
+P2,negative,3,berbat,2.626
+P2,negative,4,iade,2.595
+P2,negative,5,beğenmedim,2.589
+P2,negative,6,kötü,2.369
+P2,negative,7,almayın,2.345
+P2,negative,8,giymek,2.299
+P2,negative,9,hiç,2.22
+P2,negative,10,kalitesiz,2.219
+P2,negative,11,çöp,2.136
+P2,negative,12,tavsiye etmiyorum,2.008
+P2,negative,13,kalıp,1.872
+P2,negative,14,dar,1.813
+P2,negative,15,bozuldu,1.748
+P2,neutral,1,ama,3.28
+P2,neutral,2,fakat,2.674
+P2,neutral,3,ancak,2.179
+P2,neutral,4,biraz,1.923
+P2,neutral,5,güzel,1.488
+P2,neutral,6,orta,1.471
+P2,neutral,7,çok beğenmedim,1.459
+P2,neutral,8,diyemem,1.44
+P2,neutral,9,ortalama,1.384
+P2,neutral,10,kötü değil,1.324
+P2,neutral,11,yine de,1.285
+P2,neutral,12,kullanılabilir,1.223
+P2,neutral,13,pek,1.215
+P2,neutral,14,yalnız,1.196
+P2,neutral,15,fena,1.175
+P2,positive,1,çok güzel,2.379
+P2,positive,2,harika,2.33
+P2,positive,3,teşekkür,2.104
+P2,positive,4,çok iyi,1.808
+P2,positive,5,mükemmel,1.795
+P2,positive,6,muhteşem,1.775
+P2,positive,7,küçük değil,1.77
+P2,positive,8,yumuşacık,1.721
+P2,positive,9,uzamak,1.645
+P2,positive,10,yıllardır,1.58
+P2,positive,11,süper,1.546
+P2,positive,12,en,1.501
+P2,positive,13,gerçekten,1.498
+P2,positive,14,maskara,1.486
+P2,positive,15,tırnaklarım,1.477

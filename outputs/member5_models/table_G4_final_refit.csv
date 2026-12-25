@@ -1,0 +1,5 @@
+experiment,model,condition,C,trained_on,rows,fit_seconds,n_iter,file,n_estimators
+5,LinearSVC,P1,0.1,train+val,118724,2.19,10.0,outputs/member5_models/models/exp5_svm_p1_final.joblib,
+6,LinearSVC,P2,0.1,train+val,118724,2.13,10.0,outputs/member5_models/models/exp6_svm_p2_final.joblib,
+7,RandomForest,P1,,train+val,118724,297.58,,outputs/member5_models/models/exp7_rf_p1_final.joblib,150.0
+8,RandomForest,P2,,train+val,118724,447.38,,outputs/member5_models/models/exp8_rf_p2_final.joblib,200.0
