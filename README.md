@@ -26,7 +26,7 @@ This project presents a comparative literature review, systematic Turkish data a
 
 ---
 
-## Team Task Distribution (Görev Dağılımı)
+## Team Task Distribution
 
 | Group Member | Student ID | Assigned Role | Completed Responsibilities | Primary Artifacts |
 |---|---|---|---|---|
