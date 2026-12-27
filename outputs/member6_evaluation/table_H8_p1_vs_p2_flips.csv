@@ -1,0 +1,5 @@
+model,predictions_differ,differ_%,P2_correct_P1_wrong,P1_correct_P2_wrong,net_P2_gain_reviews,both_wrong_different_pred
+MultinomialNB,990,5.0,456,465,-9,69
+LogisticRegression,1065,5.38,473,491,-18,101
+LinearSVC,914,4.62,410,410,0,94
+RandomForest,1499,7.57,691,645,46,163

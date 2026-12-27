@@ -1,0 +1,36 @@
+{
+  "notebook": "TRSAv1_member6.ipynb",
+  "run_started": "2026-12-27T17:03:43",
+  "run_finished": "2026-12-27T17:10:45",
+  "python": "3.12.15",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8,
+  "libraries": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "seed": 42,
+  "bootstrap_replicates": 2000,
+  "bootstrap_unit": "test_near_duplicate_group",
+  "bootstrap_groups": 19328,
+  "feature_package": {
+    "X_p1_final_test.npz": "755fcc864c7eb3ddca90b47f1579f26cba1df67ef4edb3ac320971e5c04aba32",
+    "X_p1_final_trainval.npz": "af27b3aa94f72fdf7347a28fbac1122ee40dd1f34b73a88e8cc4ad40aa320b8f",
+    "X_p1_tune_train.npz": "17057cad249206c9cb71202b25f1193e16ae92fefa80c8b521686092ffc4a9d0",
+    "X_p1_tune_val.npz": "2d19e72a23ebe7ec3cdd3ecdee0467c6ab266ca24be2c380865c1f217ddd4bd1",
+    "X_p2_final_test.npz": "f8207f5f3ab9c3c2f2890dca9e98977d875265168ef99f2669b785667d39f034",
+    "X_p2_final_trainval.npz": "6537e2fe7913bc24a2ce83fb54a6b516aaf56fbadbe2dd1753b25b49ef970722",
+    "X_p2_tune_train.npz": "2321eac5c7a4be76274d4fbc88032a2a9a9234c15875e37dab5b472577094c6d",
+    "X_p2_tune_val.npz": "dd7590b1ee023030b42ff917cebc059c89e4b9c5ef1e42c35c26d254687b0cad",
+    "y_test.npy": "14ae786bfdc2f24c27f4da2b27adbae86ffbafca80caa2a0e00dde2370316a32",
+    "y_train.npy": "8f90efb0c682ab6be62476b90a93b958d060598fbd4aa245a51c30c3fed943c8",
+    "y_trainval.npy": "16c47a6be0b5ad368659e0cf58e017d156ed8c0150ebd8f361f68ef29ea7e963",
+    "y_val.npy": "7d368698cdaf67afc1e10fcbeaeec46c195f6f7d57410c9d4aa1b2c1639b21f7"
+  }
+}

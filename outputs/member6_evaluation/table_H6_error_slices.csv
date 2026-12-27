@@ -1,0 +1,12 @@
+slice,n_reviews,share_%,NB_P2_macroF1,LR_P2_macroF1,SVM_P2_macroF1,RF_P2_macroF1,LR_P1_macroF1,all4_wrong_%
+All test reviews,19789,100.0,0.7959,0.8051,0.8071,0.776,0.8059,12.45
+Negation word (değil/yok/hiç/asla),4560,23.04,0.8308,0.8429,0.8441,0.8054,0.844,8.99
+Negated verb suffix (-ma/-me/-maz),3954,19.98,0.8072,0.8108,0.8161,0.7628,0.8133,11.13
+Mixed-sentiment marker (ama/fakat/ancak),5372,27.15,0.756,0.7691,0.7702,0.725,0.7735,13.78
+Short review (≤ 3 tokens),1351,6.83,0.6465,0.6891,0.6891,0.6562,0.679,17.1
+Medium review (4–15 tokens),13267,67.04,0.8001,0.8078,0.8103,0.783,0.8094,12.89
+Long review (> 15 tokens),5171,26.13,0.8196,0.8229,0.8245,0.7798,0.8234,10.09
+ASCII-only (no Turkish diacritics),566,2.86,0.7359,0.725,0.7435,0.6678,0.7249,15.55
+Contains emoji,1573,7.95,0.7738,0.7755,0.7756,0.7369,0.7769,11.13
+In near-duplicate group (size ≥ 2),703,3.55,0.6756,0.7231,0.7203,0.7289,0.7217,17.07
+In mixed-label near-dup group,310,1.57,0.5389,0.6022,0.5955,0.5947,0.5946,28.71

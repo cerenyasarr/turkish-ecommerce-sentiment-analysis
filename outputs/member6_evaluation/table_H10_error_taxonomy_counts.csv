@@ -1,0 +1,8 @@
+error_category,negative,neutral,positive,total,share_%
+Mixed sentiment,7,7,5,19,31.7
+Label mismatch,1,10,0,11,18.3
+Negation,4,1,4,9,15.0
+Neutral or uncertain,0,5,3,8,13.3
+Domain-specific wording,3,2,1,6,10.0
+Informal spelling / lexical gap,2,1,2,5,8.3
+Irony or sarcasm,1,0,1,2,3.3

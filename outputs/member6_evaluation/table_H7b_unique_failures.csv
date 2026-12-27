@@ -1,0 +1,5 @@
+experiment_tag,total_errors,unique_failures_only_this_model,unique_wins_only_this_model
+exp2_nb_p2,4016,546,364
+exp4_lr_p2,3832,101,86
+exp6_svm_p2,3783,50,42
+exp8_rf_p2,4395,1068,515

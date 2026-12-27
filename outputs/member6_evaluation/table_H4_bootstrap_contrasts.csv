@@ -1,0 +1,25 @@
+contrast_group,contrast,metric,tag_A,tag_B,value_A,value_B,diff_A_minus_B,ci_low,ci_high,excludes_zero
+H2: Preprocessing (P2 − P1),Multinomial NB (P2 − P1),macro_f1,exp2_nb_p2,exp1_nb_p1,0.7959,0.7966,-0.0007,-0.0038,0.0023,False
+H2: Preprocessing (P2 − P1),Multinomial NB (P2 − P1),f1_negative,exp2_nb_p2,exp1_nb_p1,0.834,0.8355,-0.0015,-0.0052,0.0022,False
+H2: Preprocessing (P2 − P1),Multinomial NB (P2 − P1),f1_neutral,exp2_nb_p2,exp1_nb_p1,0.7152,0.7162,-0.001,-0.0056,0.0034,False
+H2: Preprocessing (P2 − P1),Logistic Reg. (P2 − P1),macro_f1,exp4_lr_p2,exp3_lr_p1,0.8051,0.8059,-0.0008,-0.004,0.0022,False
+H2: Preprocessing (P2 − P1),Logistic Reg. (P2 − P1),f1_negative,exp4_lr_p2,exp3_lr_p1,0.8423,0.8414,0.0009,-0.0029,0.0044,False
+H2: Preprocessing (P2 − P1),Logistic Reg. (P2 − P1),f1_neutral,exp4_lr_p2,exp3_lr_p1,0.7259,0.7274,-0.0016,-0.0064,0.0033,False
+H2: Preprocessing (P2 − P1),Linear SVC (P2 − P1),macro_f1,exp6_svm_p2,exp5_svm_p1,0.8071,0.8072,-0.0,-0.0028,0.0028,False
+H2: Preprocessing (P2 − P1),Linear SVC (P2 − P1),f1_negative,exp6_svm_p2,exp5_svm_p1,0.8444,0.844,0.0004,-0.0029,0.0041,False
+H2: Preprocessing (P2 − P1),Linear SVC (P2 − P1),f1_neutral,exp6_svm_p2,exp5_svm_p1,0.7278,0.7282,-0.0004,-0.0046,0.004,False
+H2: Preprocessing (P2 − P1),Random Forest (P2 − P1),macro_f1,exp8_rf_p2,exp7_rf_p1,0.776,0.7738,0.0022,-0.0017,0.0061,False
+H2: Preprocessing (P2 − P1),Random Forest (P2 − P1),f1_negative,exp8_rf_p2,exp7_rf_p1,0.8189,0.8165,0.0024,-0.0019,0.0068,False
+H2: Preprocessing (P2 − P1),Random Forest (P2 − P1),f1_neutral,exp8_rf_p2,exp7_rf_p1,0.6919,0.6907,0.0012,-0.0048,0.0072,False
+H1: Classifiers (P2),LR − LinearSVC (P2),macro_f1,exp4_lr_p2,exp6_svm_p2,0.8051,0.8071,-0.0021,-0.0044,0.0003,False
+H1: Classifiers (P2),LR − NB (P2),macro_f1,exp4_lr_p2,exp2_nb_p2,0.8051,0.7959,0.0092,0.0051,0.0134,True
+H1: Classifiers (P2),LR − RF (P2),macro_f1,exp4_lr_p2,exp8_rf_p2,0.8051,0.776,0.0291,0.0243,0.0338,True
+H1: Classifiers (P2),LinearSVC − NB (P2),macro_f1,exp6_svm_p2,exp2_nb_p2,0.8071,0.7959,0.0112,0.0074,0.0154,True
+H1: Classifiers (P2),LinearSVC − RF (P2),macro_f1,exp6_svm_p2,exp8_rf_p2,0.8071,0.776,0.0311,0.0265,0.0359,True
+H1: Classifiers (P2),NB − RF (P2),macro_f1,exp2_nb_p2,exp8_rf_p2,0.7959,0.776,0.0199,0.0145,0.0252,True
+H1: Classifiers (P1),LR − LinearSVC (P1),macro_f1,exp3_lr_p1,exp5_svm_p1,0.8059,0.8072,-0.0013,-0.0035,0.0011,False
+H1: Classifiers (P1),LR − NB (P1),macro_f1,exp3_lr_p1,exp1_nb_p1,0.8059,0.7966,0.0093,0.005,0.0138,True
+H1: Classifiers (P1),LR − RF (P1),macro_f1,exp3_lr_p1,exp7_rf_p1,0.8059,0.7738,0.0321,0.0273,0.0369,True
+H1: Classifiers (P1),LinearSVC − NB (P1),macro_f1,exp5_svm_p1,exp1_nb_p1,0.8072,0.7966,0.0105,0.0064,0.0146,True
+H1: Classifiers (P1),LinearSVC − RF (P1),macro_f1,exp5_svm_p1,exp7_rf_p1,0.8072,0.7738,0.0334,0.0285,0.038,True
+H1: Classifiers (P1),NB − RF (P1),macro_f1,exp1_nb_p1,exp7_rf_p1,0.7966,0.7738,0.0228,0.0171,0.028,True
